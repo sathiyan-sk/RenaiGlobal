@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO -->
+    <title>RenAi Global Solutions | Cloud-Native AI Engineering</title>
+    <meta name="description" content="RenAi Global Solutions - Engineering Intelligent Enterprise Platforms with AI & Cloud">
+    <meta name="keywords" content="AI engineering, cloud-native solutions, AI automation, enterprise AI, AI consulting, intelligent platforms">
+
+    <!-- Canonical (Prevents Duplicate Issues) -->
+    <link rel="canonical" href="https://www.renaiglobal.com/">
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Google Rich Preview) -->
+    <meta property="og:title" content="RenAi Global Solutions | Cloud-Native AI Engineering">
+    <meta property="og:description" content="We engineer intelligent enterprise platforms using AI and Cloud technologies.">
+    <meta property="og:url" content="https://www.renaiglobal.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.renaiglobal.com/og-image.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RenAi Global Solutions | Cloud-Native AI Engineering">
+    <meta name="twitter:description" content="AI & Cloud-native engineering solutions for enterprises.">
+    <meta name="twitter:image" content="https://www.renaiglobal.com/og-image.png">
+
+    <!-- Performance + Font Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Using Original Fonts (NOT Modified – Won’t Break UI) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Icon Library (Original – Won’t Break Existing Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon (Recommended) -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Schema: Helps Google Understand Your Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "RenAi Global Solutions",
+      "url": "https://www.renaiglobal.com",
+      "logo": "https://www.renaiglobal.com/logo.png",
+      "sameAs": [
+        "https://www.linkedin.com/company/renai-global"
+      ]
+    }
+    </script>
+    
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-logo">R</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" data-testid="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo" data-testid="logo">
+        <div class="logo-icon" data-testid="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C11.5 2 11 2.19 10.59 2.59L2.59 10.59C1.8 11.37 1.8 12.63 2.59 13.41L10.59 21.41C11.37 22.2 12.63 22.2 13.41 21.41L21.41 13.41C22.2 12.63 22.2 11.37 21.41 10.59L13.41 2.59C13 2.19 12.5 2 12 2M12 4L20 12L12 20L4 12L12 4M11 6V11H6V13H11V18H13V13H18V11H13V6H11Z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main" data-testid="logo-main">RenAI Global</span>
+          <span class="logo-sub" data-testid="logo-sub">SOLUTIONS PRIVATE LIMITED</span>
+        </div>
+      </a>
+      <!-- FIX: hamburger now toggles 'navMenu' (matches HTML id) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" type="button" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#techstack">Tech Stack</a></li>
+        <li><a href="#casestudies">Case Studies</a></li>
+        <li><a href="#whyus">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero" data-testid="hero-section">
+    <div class="hero-content">
+      <h1 data-testid="hero-title">Engineering Intelligent Enterprise Platforms with AI &amp; Cloud</h1>
+      <p data-testid="hero-description">
+        We architect scalable software systems powered by Generative AI and secure multi-cloud environments.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary" data-testid="btn-talk-experts">Talk to Our Experts</a>
+        <a href="#services" class="btn-secondary" data-testid="btn-explore-solutions">Explore Solutions</a>
+      </div>
+      <div class="hero-features">
+        <div class="feature-badge">
+          <div class="feature-icon">🤖</div>
+          <div class="feature-text">Generative AI<br>Engineering</div>
+        </div>
+        <div class="feature-badge">
+          <div class="feature-icon">☁️</div>
+          <div class="feature-text">Multi-Cloud<br>Architecture</div>
+        </div>
+        <div class="feature-badge">
+          <div class="feature-icon">🔒</div>
+          <div class="feature-text">Enterprise<br>Security</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <img src="components/team.jpg" alt="RenAi Engineering Team" class="about-image" />
+          <div class="about-image-border"></div>
+          <div class="about-corner about-corner-tl"></div>
+          <div class="about-corner about-corner-br"></div>
+          <div class="about-image-label">
+            <div class="about-label-value">Est. 2025</div>
+            <div class="about-label-text">India · Global Operations</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="overline reveal">About RenAi Global</span>
+          <div class="section-divider reveal" style="margin-top:16px;"></div>
+          <h2 class="section-h2 reveal">Engineering-Grade AI &amp; Cloud Solutions for the Enterprise</h2>
+          <p class="section-sub reveal reveal-delay-1" style="margin-top:20px;">
+            RenAi Global Solutions is a cloud-native engineering firm specialising in Generative AI systems, enterprise software platforms, and multi-cloud infrastructure. We are not a consultancy — we are an engineering company. Every engagement is delivered by senior architects and engineers with deep platform expertise.
+          </p>
+          <div class="about-pillars">
+            <div class="about-pillar reveal reveal-delay-1">
+              <div class="about-pillar-num">01</div>
+              <div>
+                <div class="about-pillar-title">Architecture-First Delivery</div>
+                <div class="about-pillar-text">We design before we build. Every project begins with a formal architecture review covering system design, security posture, and scalability modeling.</div>
+              </div>
+            </div>
+            <div class="about-pillar reveal reveal-delay-2">
+              <div class="about-pillar-num">02</div>
+              <div>
+                <div class="about-pillar-title">Enterprise AI Governance</div>
+                <div class="about-pillar-text">Our AI systems include model governance frameworks, bias audits, and explainability layers required for regulated enterprise environments.</div>
+              </div>
+            </div>
+            <div class="about-pillar reveal reveal-delay-3">
+              <div class="about-pillar-num">03</div>
+              <div>
+                <div class="about-pillar-title">Outcome-Benchmarked Engineering</div>
+                <div class="about-pillar-text">We define measurable KPIs — cost reduction targets, performance benchmarks, latency SLAs — and align our engineering to those business outcomes.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOUD STRIP -->
+  <div id="cloudstrip">
+    <div class="cloud-strip-inner">
+      <div class="cloud-strip-item"><i class="fa-brands fa-microsoft"></i><span>Microsoft Azure</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-aws"></i><span>Amazon AWS</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-google"></i><span>Google Cloud</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-dharmachakra"></i><span>Kubernetes</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-layer-group"></i><span>Terraform</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-robot"></i><span>LangChain</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-microchip"></i><span>Azure OpenAI</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-brain"></i><span>Vertex AI</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-code-branch"></i><span>ArgoCD</span></div>
+      <!-- duplicate set for seamless loop -->
+      <div class="cloud-strip-item"><i class="fa-brands fa-microsoft"></i><span>Microsoft Azure</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-aws"></i><span>Amazon AWS</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-google"></i><span>Google Cloud</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-dharmachakra"></i><span>Kubernetes</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-layer-group"></i><span>Terraform</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-robot"></i><span>LangChain</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-microchip"></i><span>Azure OpenAI</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-brain"></i><span>Vertex AI</span></div>
+      <div class="cloud-strip-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+      <div class="cloud-strip-item"><i class="fa-solid fa-code-branch"></i><span>ArgoCD</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header-row">
+        <div class="section-header reveal" style="margin-bottom:0;">
+          <span class="overline"> Service Pillars</span>
+          <div class="section-divider" style="margin-top:16px;"></div>
+          <h2 class="section-h2">Five Engineering<br />Competency Pillars</h2>
+          <p class="section-sub" style="margin-top:16px;">End-to-end platform delivery across AI, software, cloud, and infrastructure engineering.</p>
+        </div>
+        <div class="pillar-tabs reveal">
+          <button class="pillar-tab active" onclick="filterService('all', event)">All</button>
+          <button class="pillar-tab" onclick="filterService('ai', event)">AI Systems</button>
+          <button class="pillar-tab" onclick="filterService('software', event)">Software</button>
+          <button class="pillar-tab" onclick="filterService('cloud', event)">Cloud</button>
+        </div>
+      </div>
+
+      <div class="services-bento">
+        <!-- Card 1: AI — Featured -->
+        <div class="service-card service-card-featured trace-beam reveal" data-pillar="ai">
+          <div class="service-card-number">01 / AI ENGINEERING</div>
+          <div class="service-card-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3 class="service-card-title">Generative AI &amp; Enterprise LLM Systems</h3>
+          <p class="service-card-desc">
+            We design and deploy production-grade Generative AI systems — custom LLM integrations, RAG pipelines, AI agents, and enterprise copilots — engineered for reliability, governance, and measurable business outcomes.
+          </p>
+          <div class="service-features">
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Custom LLM Integration &amp; Fine-Tuning Pipelines
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              AI Workflow Automation &amp; Intelligent RPA
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              RAG Pipelines, Vector Databases, Embeddings
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              AI Model Governance &amp; Responsible AI Frameworks
+            </div>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">GPT-4o</span>
+            <span class="service-tag">LangChain</span>
+            <span class="service-tag">Azure OpenAI</span>
+            <span class="service-tag">Vertex AI</span>
+            <span class="service-tag">SageMaker</span>
+          </div>
+          <img src="components/workgroup.jpg" alt="AI Systems" class="service-image" />
+        </div>
+
+        <!-- Card 2: Software Engineering -->
+        <div class="service-card trace-beam reveal reveal-delay-1" data-pillar="software">
+          <div class="service-card-number">02 / SOFTWARE ENGINEERING</div>
+          <div class="service-card-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 class="service-card-title">Enterprise Software &amp; SaaS Engineering</h3>
+          <p class="service-card-desc">
+            We engineer scalable enterprise platforms, SaaS products, and microservices architectures — delivering robust backend systems, API frameworks, and high-performance UI layers designed for enterprise reliability.
+          </p>
+          <div class="service-features">
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Enterprise Web Platforms &amp; Portals
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              SaaS Product Architecture &amp; Development
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Microservices &amp; Event-Driven API Systems
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Scalable Backend &amp; Database Engineering
+            </div>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">Node.js</span>
+            <span class="service-tag">Python</span>
+            <span class="service-tag">React</span>
+            <span class="service-tag">Kafka</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Cloud DevOps -->
+        <div class="service-card trace-beam reveal reveal-delay-2" data-pillar="cloud">
+          <div class="service-card-number">03 / CLOUD &amp; DEVOPS</div>
+          <div class="service-card-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3 class="service-card-title">Cloud &amp; DevOps Engineering</h3>
+          <p class="service-card-desc">
+            We architect and automate cloud infrastructure across Azure, AWS, and GCP — deploying Kubernetes clusters, CI/CD pipelines, and Infrastructure as Code that scales with enterprise demand.
+          </p>
+          <div class="service-features">
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Multi-Cloud Architecture &amp; Governance
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              CI/CD Pipeline Automation
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Kubernetes &amp; Container Orchestration
+            </div>
+            <div class="service-feature">
+              <span class="service-feature-icon"><i class="fa-solid fa-check"></i></span>
+              Terraform IaC · Cloud Cost Optimization
+            </div>
+          </div>
+          <div class="service-tags">
+            <span class="service-tag">AKS</span>
+            <span class="service-tag">EKS</span>
+            <span class="service-tag">Terraform</span>
+            <span class="service-tag">ArgoCD</span>
+          </div>
+        </div>
+
+        <!-- Card 4: UI/UX -->
+        <div class="service-card trace-beam reveal reveal-delay-3" data-pillar="software">
+          <div class="service-card-number">04 / UI·UX ENGINEERING</div>
+          <div class="service-card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3 class="service-card-title">UI/UX System Design</h3>
+          <p class="service-card-desc">
+            Precision-engineered design systems and component libraries built for enterprise web platforms — optimized for usability, accessibility, and performance at scale.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Design Systems</span>
+            <span class="service-tag">Figma</span>
+            <span class="service-tag">WCAG 2.1</span>
+          </div>
+          <img src="components/piechart.jpg" alt="UI/UX Design" class="service-image" style="height:120px;" />
+        </div>
+
+        <!-- Card 5: Migration -->
+        <div class="service-card trace-beam reveal reveal-delay-4" data-pillar="cloud">
+          <div class="service-card-number">05 / MODERNIZATION</div>
+          <div class="service-card-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+          <h3 class="service-card-title">Cloud Migration &amp; Modernization</h3>
+          <p class="service-card-desc">
+            Structured lift-and-shift, replatforming, and re-architecture programs — migrating legacy monoliths to cloud-native microservices with zero-downtime strategies.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Migration</span>
+            <span class="service-tag">Refactoring</span>
+            <span class="service-tag">Azure Migrate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section id="techstack">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">// Technology Stack</span>
+        <div class="section-divider" style="margin-top:16px;"></div>
+        <h2 class="section-h2">Engineering-Grade<br />Technology Stack</h2>
+        <p class="section-sub">Our stack is curated for enterprise reliability, security, and performance. No experimental tools in production systems.</p>
+      </div>
+      <div class="techstack-grid">
+        <div class="tech-category reveal">
+          <div class="tech-category-title">// Cloud Platforms</div>
+          <div class="tech-items">
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-microsoft"></i> Microsoft Azure</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="95"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-aws"></i> Amazon AWS</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="90"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-google"></i> Google Cloud</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="85"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-dharmachakra"></i> Kubernetes</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="92"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-layer-group"></i> Terraform</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="88"></div></div></div>
+          </div>
+        </div>
+        <div class="tech-category reveal reveal-delay-1">
+          <div class="tech-category-title">// AI &amp; ML Systems</div>
+          <div class="tech-items">
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-microchip"></i> Azure OpenAI</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="94"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-robot"></i> LangChain</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="90"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-brain"></i> Vertex AI</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="85"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-database"></i> Vector DBs</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="87"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-chart-line"></i> SageMaker</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="80"></div></div></div>
+          </div>
+        </div>
+        <div class="tech-category reveal reveal-delay-2">
+          <div class="tech-category-title">// Engineering Stack</div>
+          <div class="tech-items">
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-node-js"></i> Node.js</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="93"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-python"></i> Python</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="95"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-react"></i> React</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="90"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-brands fa-docker"></i> Docker</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="92"></div></div></div>
+            <div class="tech-item"><div class="tech-item-name"><i class="fa-solid fa-code-branch"></i> ArgoCD</div><div class="tech-bar-wrap"><div class="tech-bar-fill" data-width="85"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <section id="casestudies">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="overline">// Delivered Outcomes</span>
+        <div class="section-divider" style="margin-top:16px;"></div>
+        <h2 class="section-h2">Engineering Impact<br />Across Industries</h2>
+        <p class="section-sub">Measurable outcomes from production deployments across financial services, healthcare, and e-commerce.</p>
+      </div>
+      <div class="metrics-row">
+        <div class="metric-card reveal">
+          <div class="metric-value"><span class="counter-num" data-target="60">0</span>%</div>
+          <div class="metric-label">Infra Cost Savings</div>
+        </div>
+        <div class="metric-card reveal reveal-delay-1">
+          <div class="metric-value"><span class="counter-num" data-target="24">0</span>/7</div>
+          <div class="metric-label">Service Support</div>
+        </div>
+        <div class="metric-card reveal reveal-delay-2">
+          <div class="metric-value"><span class="counter-num" data-target="99">0</span>.9%</div>
+          <div class="metric-label">Platform Availability</div>
+        </div>
+        <div class="metric-card reveal reveal-delay-3">
+          <div class="metric-value"><span class="counter-num" data-target="8">0</span>x</div>
+          <div class="metric-label">Deployment Velocity</div>
+        </div>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card reveal">
+          <div class="case-industry">Financial Services</div>
+          <h3 class="case-title">AI-Powered Risk Intelligence Platform</h3>
+          <p class="case-problem"><strong style="color:var(--text-muted);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">CHALLENGE:</strong> Legacy risk models with 48-hour reporting latency failing regulatory compliance timelines.</p>
+          <p class="case-solution"><strong style="color:var(--primary-glow);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">SOLUTION:</strong> Built a real-time risk intelligence engine on Azure with GPT-4 integration, streaming analytics, and automated compliance reporting.</p>
+          <div class="case-impact">
+            <div class="case-impact-item"><div class="case-impact-value">94%</div><div class="case-impact-label">Latency Reduction</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">3.2x</div><div class="case-impact-label">Analyst Productivity</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">100%</div><div class="case-impact-label">Compliance Rate</div></div>
+          </div>
+        </div>
+        <div class="case-card reveal reveal-delay-1">
+          <div class="case-industry">Healthcare</div>
+          <h3 class="case-title">Clinical AI Documentation Engine</h3>
+          <p class="case-problem"><strong style="color:var(--text-muted);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">CHALLENGE:</strong> Physicians spending 35% of time on documentation rather than patient care.</p>
+          <p class="case-solution"><strong style="color:var(--primary-glow);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">SOLUTION:</strong> Deployed a HIPAA-compliant ambient clinical documentation system using fine-tuned medical LLMs integrated with existing EHR workflows.</p>
+          <div class="case-impact">
+            <div class="case-impact-item"><div class="case-impact-value">78%</div><div class="case-impact-label">Doc. Time Saved</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">98%</div><div class="case-impact-label">Accuracy Rate</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">4.8★</div><div class="case-impact-label">Physician Rating</div></div>
+          </div>
+        </div>
+        <div class="case-card reveal reveal-delay-2">
+          <div class="case-industry">E-Commerce</div>
+          <h3 class="case-title">Cloud-Native Commerce Platform</h3>
+          <p class="case-problem"><strong style="color:var(--text-muted);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">CHALLENGE:</strong> Monolithic platform collapsing under 10x traffic spikes during sale events — revenue lost to downtime.</p>
+          <p class="case-solution"><strong style="color:var(--primary-glow);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;">SOLUTION:</strong> Decomposed into 22 AWS Lambda + EKS microservices with auto-scaling policies, DynamoDB global tables, and CloudFront edge caching for 99.9% availability.</p>
+          <div class="case-impact">
+            <div class="case-impact-item"><div class="case-impact-value">10x</div><div class="case-impact-label">Load Capacity</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">0</div><div class="case-impact-label">Downtime Events</div></div>
+            <div class="case-impact-item"><div class="case-impact-value">40%</div><div class="case-impact-label">Revenue Growth</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="whyus">
+    <div class="container">
+      <div class="whyus-layout">
+        <div class="whyus-left">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="overline reveal">// Engineering Differentiators</span>
+            <div class="section-divider reveal" style="margin-top:16px;"></div>
+            <h2 class="section-h2 reveal">Why Engineering Leaders<br />Choose RenAi Global</h2>
+          </div>
+          <div class="differentiators">
+            <div class="diff-item reveal">
+              <div class="diff-num">01</div>
+              <div class="diff-content">
+                <div class="diff-title">Architecture-First Engagement Model</div>
+                <div class="diff-text">Every project begins with a structured architecture review — system design, cloud topology, security posture, and scalability modeling — before a single line of code is written.</div>
+              </div>
+            </div>
+            <div class="diff-item reveal reveal-delay-1">
+              <div class="diff-num">02</div>
+              <div class="diff-content">
+                <div class="diff-title">Platform-Agnostic Multi-Cloud Architecture</div>
+                <div class="diff-text">Certified engineers operating natively across Azure, AWS, and GCP — not resellers of cloud services. We design platform-agnostic architectures that avoid vendor lock-in.</div>
+              </div>
+            </div>
+            <div class="diff-item reveal reveal-delay-2">
+              <div class="diff-num">03</div>
+              <div class="diff-content">
+                <div class="diff-title">Security &amp; Compliance Embedded by Default</div>
+                <div class="diff-text">Zero-trust principles, IAM governance, data residency compliance (GDPR, HIPAA, SOC 2), and automated security posture management are embedded in every architecture.</div>
+              </div>
+            </div>
+            <div class="diff-item reveal reveal-delay-3">
+              <div class="diff-num">04</div>
+              <div class="diff-content">
+                <div class="diff-title">AI Systems Built for Enterprise Governance</div>
+                <div class="diff-text">Every generative AI and ML system we architect includes model governance, bias audits, access controls, cost guardrails, and explainability layers required for enterprise adoption.</div>
+              </div>
+            </div>
+            <div class="diff-item reveal reveal-delay-4">
+              <div class="diff-num">05</div>
+              <div class="diff-content">
+                <div class="diff-title">ROI-Benchmarked Engineering Outcomes</div>
+                <div class="diff-text">We define measurable KPIs at project inception and our engineering commitments are aligned to business outcomes, not deliverable checklists.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="whyus-right reveal reveal-delay-2">
+          <div class="whyus-image-wrap">
+            <img src="components/cloudserver.jpg" alt="Engineering Team" class="whyus-image" />
+            <div class="whyus-corner-tl"></div>
+            <div class="whyus-corner-br"></div>
+          </div>
+          <div class="whyus-credentials">
+            <div class="cred-item"><i class="fa-solid fa-certificate cred-icon"></i><span class="cred-text">Microsoft Azure Certified</span></div>
+            <div class="cred-item"><i class="fa-solid fa-award cred-icon"></i><span class="cred-text">AWS Certified Partners</span></div>
+            <div class="cred-item"><i class="fa-solid fa-shield-halved cred-icon"></i><span class="cred-text">ISO 27001 Aligned</span></div>
+            <div class="cred-item"><i class="fa-solid fa-globe cred-icon"></i><span class="cred-text">Global Delivery Model</span></div>
+            <div class="cred-item"><i class="fa-solid fa-lock cred-icon"></i><span class="cred-text">SOC 2 Ready</span></div>
+            <div class="cred-item"><i class="fa-solid fa-handshake cred-icon"></i><span class="cred-text">GCP Technology Partner</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-bg-gradient"></div>
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left">
+          <span class="overline reveal">// Initiate an Engagement</span>
+          <div class="section-divider reveal" style="margin-top:16px;"></div>
+          <h2 class="section-h2 reveal">Ready to Engineer<br />Your Next Platform?</h2>
+          <p class="section-sub reveal reveal-delay-1" style="margin-top:16px;">
+            Connect with our architecture team to scope your AI or cloud engineering program. We typically respond within one business day and begin with a structured discovery session.
+          </p>
+          <div class="contact-info-items">
+            <div class="contact-info-item reveal reveal-delay-1">
+              <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-info-label">Enterprise Enquiries</div>
+                <div class="contact-info-value">contactus@renaiglobal.com</div>
+              </div>
+            </div>
+            <div class="contact-info-item reveal reveal-delay-2">
+              <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-info-label">Direct Line</div>
+                <div class="contact-info-value">+91 75983 26133</div>
+              </div>
+            </div>
+            <div class="contact-info-item reveal reveal-delay-3">
+              <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-info-label">Office</div>
+                <div class="contact-info-value">Salem, TamilNadu, India<br />Serving Global Clients</div>
+              </div>
+            </div>
+            <div class="contact-info-item reveal reveal-delay-4">
+              <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <div class="contact-info-label">Business Hours</div>
+                <div class="contact-info-value">Mon–Fri, 09:00–19:00 IST<br />24/7 Incident Response Available</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal reveal-delay-2">
+          <div class="contact-form" id="contactFormWrap">
+            <div id="formContent">
+              <div style="margin-bottom:28px;">
+                <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;">// ENGAGEMENT REQUEST</div>
+                <div style="font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--text-primary);">Get a Connection</div>
+              </div>
+              <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="fname">First Name</label>
+                    <input type="text" id="fname" class="form-input" placeholder="Enter your name.." required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lname">Last Name</label>
+                    <input type="text" id="lname" class="form-input" placeholder="" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">Your Email</label>
+                  <input type="email" id="email" class="form-input" placeholder="eg. project.with.us@yourcompany.com" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="company">Company &amp; Role</label>
+                  <input type="text" id="company" class="form-input" placeholder="Biona Group Corp · CTO" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="service">Primary Service Interest</label>
+                  <select id="service" class="form-select form-input">
+                    <option value="">Select a service pillar</option>
+                    <option>Generative AI &amp; LLM Engineering</option>
+                    <option>Enterprise Software &amp; SaaS</option>
+                    <option>Cloud &amp; DevOps Engineering</option>
+                    <option>Cloud Migration &amp; Modernization</option>
+                    <option>UI/UX System Design</option>
+                    <option>End-to-End Platform Build</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="message">Project Brief</label>
+                  <textarea id="message" class="form-textarea form-input" placeholder="Describe your engineering challenge or platform requirements..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary form-submit">
+                  <i class="fa-solid fa-paper-plane"></i> Submit Engagement Request
+                </button>
+              </form>
+            </div>
+            <div class="form-success" id="formSuccess">
+              <div class="form-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <div class="form-success-text">Request received. Our architecture team will contact you within one business day.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="logo" style="display:inline-flex;">
+            <div class="logo-icon" style="width:36px;height:36px;font-size:1.2rem;border-radius:8px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C11.5 2 11 2.19 10.59 2.59L2.59 10.59C1.8 11.37 1.8 12.63 2.59 13.41L10.59 21.41C11.37 22.2 12.63 22.2 13.41 21.41L21.41 13.41C22.2 12.63 22.2 11.37 21.41 10.59L13.41 2.59C13 2.19 12.5 2 12 2M12 4L20 12L12 20L4 12L12 4M11 6V11H6V13H11V18H13V13H18V11H13V6H11Z"/>
+              </svg>
+            </div>
+            <div class="logo-text" style="margin-left:10px;">
+              <span class="logo-main" style="font-size:1.1rem;">RenAI Global Solutions</span>
+              <span class="logo-sub">PRIVATE LIMITED</span>
+            </div>
+          </a>
+          <p class="footer-brand-text">Engineering intelligent enterprise platforms with AI &amp; cloud. Architecture-first. Outcome-driven.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Services</div>
+          <div class="footer-links">
+            <a href="#services">Generative AI Engineering</a>
+            <a href="#services">Enterprise Software</a>
+            <a href="#services">Cloud &amp; DevOps</a>
+            <a href="#services">Cloud Migration</a>
+            <a href="#services">UI/UX Design</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <div class="footer-links">
+            <a href="#about">About Us</a>
+            <a href="#casestudies">Case Studies</a>
+            <a href="#whyus">Why RenAi</a>
+            <a href="#contact">Careers</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Technology</div>
+          <div class="footer-links">
+            <a href="#techstack">Azure &amp; AWS</a>
+            <a href="#techstack">Google Cloud</a>
+            <a href="#techstack">LLM Systems</a>
+            <a href="#techstack">Kubernetes</a>
+            <a href="#techstack">Terraform</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026 RenAI Global Solutions Private Limited · All Rights Reserved</div>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scrolltop" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+<script src="main.js"></script>
+</body>
+</html>

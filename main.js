@@ -245,7 +245,7 @@
 <h3>7. Third-Party Links</h3>
 <p>This website may contain links to third-party websites. RenAI has no control over and accepts no responsibility for the content, privacy policies, or practices of any third-party site.</p>
 <h3>8. Governing Law & Jurisdiction</h3>
-<p>These Terms of Service shall be governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts of <strong>Bengaluru, Karnataka, India</strong>.</p>
+<p>These Terms of Service shall be governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts of <strong>Salem, Tamilnadu, India</strong>.</p>
 <h3>9. Modifications</h3>
 <p>RenAI reserves the right to modify these Terms of Service at any time. Continued use of the website after changes constitutes acceptance of the updated terms.</p>
 <h3>10. Contact</h3>

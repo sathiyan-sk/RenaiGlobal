@@ -549,7 +549,7 @@
               <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
               <div>
                 <div class="contact-info-label">Enterprise Enquiries</div>
-                <div class="contact-info-value">contactus@renaiglobal.com</div>
+                <div class="contact-info-value">admin@renaiglobal.com</div>
               </div>
             </div>
             <div class="contact-info-item reveal reveal-delay-2">
@@ -681,15 +681,67 @@
           </div>
         </div>
       </div>
-      <div class="footer-bottom">
-        <div class="footer-copy">© 2026 RenAI Global Solutions Private Limited · All Rights Reserved</div>
-        <div class="footer-social">
-          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-        </div>
-      </div>
+<div class="footer-bottom">
+
+  <!-- Copyright — now uses dynamic JS year -->
+  <div class="footer-copy">
+    &copy; <span id="footer-year"></span> RenAI Global Solutions Private Limited. All Rights Reserved.
+  </div>
+
+  <!-- NEW: Privacy & Terms links -->
+  <div class="footer-legal-links">
+    <a href="#" class="footer-legal-link" onclick="openLegalModal('privacy'); return false;">
+      <i class="fa-solid fa-shield-halved"></i> Privacy Policy
+    </a>
+    <span class="footer-legal-sep">&nbsp;|&nbsp;</span>
+    <a href="#" class="footer-legal-link" onclick="openLegalModal('terms'); return false;">
+      <i class="fa-solid fa-file-lines"></i> Terms of Service
+    </a>
+  </div>
+
+  <!-- Social icons — unchanged from your original -->
+  <div class="footer-social">
+    <a href="" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    <a href="" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+  </div>
+
+</div>
     </div>
+    <div id="legalModalOverlay" class="legal-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" style="display:none;">
+  <div class="legal-modal-box">
+
+    <div class="legal-modal-header">
+      <div class="legal-modal-title-row">
+        <i id="legalModalIcon" class="fa-solid fa-shield-halved legal-modal-icon"></i>
+        <h2 id="legalModalTitle" class="legal-modal-title">Privacy Policy</h2>
+      </div>
+      <button class="legal-modal-close" onclick="closeLegalModal()" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="legal-modal-meta">
+      <i class="fa-solid fa-building"></i>
+      <span id="legalModalMeta">RenAI Global Solutions Private Limited &bull; Effective: 1 January 2026</span>
+    </div>
+
+    <div id="legalModalBody" class="legal-modal-body">
+      <!-- Injected by JavaScript -->
+    </div>
+
+    <div class="legal-modal-footer-bar">
+      <span class="legal-modal-footer-note">
+        <i class="fa-solid fa-envelope"></i>
+        Questions? <a href="mailto:contactus@renaiglobal.com">contactus@renaiglobal.com</a>
+      </span>
+      <button class="legal-close-btn" onclick="closeLegalModal()">
+        <i class="fa-solid fa-xmark"></i> Close
+      </button>
+    </div>
+
+  </div>
+</div>
   </footer>
 
   <!-- SCROLL TO TOP -->

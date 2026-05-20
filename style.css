@@ -877,3 +877,251 @@
       .stat-value        { font-size:28px; }
       .contact-form      { padding:28px; }
     }
+
+    /* footer updation for privary and policy and terms and conditions */
+    /* ── Legal links in footer-bottom ─────────────────────────── */
+.footer-legal-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.footer-legal-link {
+  color: var(--text-muted, #9ca3af);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  transition: color 0.2s ease;
+}
+
+.footer-legal-link:hover {
+  color: var(--accent, #00e5b8);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-legal-link i { font-size: 11px; opacity: 0.75; }
+
+.footer-legal-sep {
+  color: var(--text-muted, #555);
+  font-size: 11px;
+  user-select: none;
+}
+
+/* ── Modal Overlay ─────────────────────────────────────────── */
+.legal-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: legalFadeIn 0.2s ease;
+}
+
+@keyframes legalFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Modal Box ─────────────────────────────────────────────── */
+.legal-modal-box {
+  background: var(--card-bg, #0f1117);
+  border: 1px solid var(--border, rgba(255,255,255,0.09));
+  border-radius: 14px;
+  width: 100%;
+  max-width: 760px;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.65);
+  animation: legalSlideUp 0.25s cubic-bezier(0.16,1,0.3,1);
+}
+
+@keyframes legalSlideUp {
+  from { opacity: 0; transform: translateY(28px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── Modal Header ──────────────────────────────────────────── */
+.legal-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 28px 16px;
+  border-bottom: 1px solid var(--border, rgba(255,255,255,0.07));
+  flex-shrink: 0;
+}
+
+.legal-modal-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.legal-modal-icon {
+  font-size: 20px;
+  color: var(--accent, #00e5b8);
+}
+
+.legal-modal-title {
+  font-family: var(--font-head, 'Outfit', sans-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary, #fff);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.legal-modal-close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: rgba(255,255,255,0.06);
+  border-radius: 8px;
+  color: var(--text-muted, #9ca3af);
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+  flex-shrink: 0;
+}
+
+.legal-modal-close:hover {
+  background: rgba(255,255,255,0.13);
+  color: #fff;
+}
+
+/* ── Modal Meta Bar ─────────────────────────────────────────── */
+.legal-modal-meta {
+  padding: 9px 28px;
+  font-size: 11px;
+  color: var(--text-muted, #6b7280);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid var(--border, rgba(255,255,255,0.05));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.legal-modal-meta i { color: var(--accent, #00e5b8); font-size: 11px; }
+
+/* ── Modal Scrollable Body ──────────────────────────────────── */
+.legal-modal-body {
+  padding: 28px;
+  overflow-y: auto;
+  flex: 1;
+  color: var(--text-secondary, #c9d1d9);
+  font-size: 14px;
+  line-height: 1.78;
+}
+
+.legal-modal-body::-webkit-scrollbar { width: 5px; }
+.legal-modal-body::-webkit-scrollbar-track { background: transparent; }
+.legal-modal-body::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+.legal-modal-body h3 {
+  font-family: var(--font-head, 'Outfit', sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent, #00e5b8);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin: 26px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border, rgba(255,255,255,0.06));
+}
+
+.legal-modal-body h3:first-child { margin-top: 0; }
+.legal-modal-body p { margin-bottom: 12px; max-width: none; }
+
+.legal-modal-body ul {
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+.legal-modal-body ul li {
+  margin-bottom: 6px;
+  list-style: disc;
+}
+
+.legal-modal-body a {
+  color: var(--accent, #00e5b8);
+  text-decoration: none;
+}
+
+.legal-modal-body a:hover { text-decoration: underline; }
+.legal-modal-body strong { color: var(--text-primary, #fff); font-weight: 600; }
+
+/* ── Modal Footer Bar ───────────────────────────────────────── */
+.legal-modal-footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  border-top: 1px solid var(--border, rgba(255,255,255,0.07));
+  background: rgba(255,255,255,0.02);
+  flex-shrink: 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.legal-modal-footer-note {
+  font-size: 12px;
+  color: var(--text-muted, #6b7280);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legal-modal-footer-note i { color: var(--accent, #00e5b8); }
+.legal-modal-footer-note a { color: var(--accent, #00e5b8); text-decoration: none; }
+.legal-modal-footer-note a:hover { text-decoration: underline; }
+
+.legal-close-btn {
+  background: var(--accent, #00e5b8);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: opacity 0.2s;
+  font-family: var(--font-head, 'Outfit', sans-serif);
+  letter-spacing: 0.02em;
+}
+
+.legal-close-btn:hover { opacity: 0.82; }
+
+/* ── Prevent background scroll when modal open ──────────────── */
+body.legal-modal-open { overflow: hidden; }
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .legal-modal-box { border-radius: 10px; max-height: 92vh; }
+  .legal-modal-header,
+  .legal-modal-body,
+  .legal-modal-footer-bar { padding-left: 16px; padding-right: 16px; }
+  .legal-modal-title { font-size: 17px; }
+  .footer-legal-links { flex-wrap: wrap; justify-content: center; }
+}

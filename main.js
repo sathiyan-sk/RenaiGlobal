@@ -1,14 +1,3 @@
-    /* ---- LOADER ---- */
-    window.addEventListener('load', function() {
-      setTimeout(function() {
-        var loader = document.getElementById('loader');
-        if (loader) loader.classList.add('hidden');
-        document.querySelectorAll('#hero .reveal').forEach(function(el, i) {
-          setTimeout(function() { el.classList.add('visible'); }, i * 120);
-        });
-      }, 900);
-    });
-
     /* ---- NAVBAR SCROLL (null-safe) ---- */
     var navbar = document.querySelector('.navbar');
     var scrollTopBtn = document.getElementById('scrolltop');

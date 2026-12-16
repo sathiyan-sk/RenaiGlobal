@@ -104,6 +104,7 @@
                   transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .reveal.visible        { opacity: 1; transform: translateY(0); }
+    #hero .reveal           { opacity: 1; transform: none; }
     .reveal-delay-1        { transition-delay: 0.1s; }
     .reveal-delay-2        { transition-delay: 0.2s; }
     .reveal-delay-3        { transition-delay: 0.3s; }
@@ -202,6 +203,10 @@
     .logo {
       display: flex; align-items: center;
       text-decoration: none; color: var(--text-white); gap: 12px;
+    }
+    .logo-bird {
+      width: 56px; height: 56px;
+      object-fit: contain; flex: 0 0 auto; display: block;
     }
     .logo-icon {
       width: 48px; height: 48px;
@@ -332,6 +337,7 @@
       .logo-main  { font-size: 1.3rem; }
       .logo-sub   { font-size: 0.52rem; letter-spacing: 1.8px; }
       .logo-icon  { width: 42px; height: 42px; font-size: 1.4rem; }
+      .logo-bird  { width: 48px; height: 48px; }
       .nav-menu   { gap: 1.5rem; font-size: 0.88rem; }
       .hero-content h1  { font-size: 2.5rem; }
       .hero-features    { flex-direction: column; gap: 1.8rem; }
@@ -820,29 +826,6 @@
     }
     #scrolltop.visible { opacity:1; transform:translateY(0); pointer-events:auto; }
     #scrolltop:hover   { background:var(--primary-glow); box-shadow:0 0 20px rgba(59,130,246,0.4); }
-
-    /* =============================================
-       LOADING SCREEN
-    ============================================= */
-    #loader {
-      position:fixed; inset:0; background:var(--bg); z-index:99999;
-      display:flex; align-items:center; justify-content:center;
-      flex-direction:column; gap:24px;
-      transition:opacity 0.6s ease, visibility 0.6s ease;
-    }
-    #loader.hidden { opacity:0; visibility:hidden; }
-    .loader-logo {
-      width:56px; height:56px;
-      background:linear-gradient(135deg,var(--primary),var(--accent));
-      display:flex; align-items:center; justify-content:center;
-      font-family:var(--font-head); font-size:24px; font-weight:800; color:#fff;
-      clip-path:polygon(15% 0%,85% 0%,100% 15%,100% 85%,85% 100%,15% 100%,0% 85%,0% 15%);
-      animation:loader-pulse 1.5s ease-in-out infinite;
-    }
-    @keyframes loader-pulse { 0%,100%{transform:scale(1);opacity:1;} 50%{transform:scale(0.95);opacity:0.8;} }
-    .loader-bar { width:200px; height:2px; background:var(--surface-hi); position:relative; overflow:hidden; }
-    .loader-bar-fill { position:absolute; left:-100%; top:0; height:100%; width:100%; background:linear-gradient(to right,var(--primary),var(--accent)); animation:loader-bar 1.2s ease-in-out forwards; }
-    @keyframes loader-bar { 0%{left:-100%;} 100%{left:0%;} }
 
     /* =============================================
        COUNTER
